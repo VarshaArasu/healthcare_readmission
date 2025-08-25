@@ -1,0 +1,501 @@
+race,gender,age,admission_type,time_in_hospital,num_lab_procedures,num_medications,number_diagnoses,diag_1,readmitted
+Hispanic,Female,[10-20),Emergency,6,89,2,1,COPD,NO
+Other,Female,[70-80),Emergency,12,63,1,7,Diabetes,>30
+Asian,Female,[70-80),Emergency,11,61,10,5,Cancer,NO
+Other,Male,[0-10),Urgent,13,12,21,8,Cancer,NO
+Other,Female,[20-30),Elective,4,50,5,9,Diabetes,NO
+AfricanAmerican,Male,[80-90),Emergency,2,15,2,7,Infection,NO
+Asian,Male,[40-50),Elective,14,34,22,7,Hypertension,NO
+Asian,Male,[50-60),Emergency,2,22,16,1,Hypertension,NO
+Asian,Male,[30-40),Emergency,9,17,25,4,Diabetes,<30
+Other,Female,[10-20),Elective,5,30,2,2,Hypertension,NO
+Hispanic,Female,[70-80),Urgent,4,77,10,2,Kidney Disease,<30
+Asian,Male,[50-60),Emergency,10,34,2,2,COPD,<30
+Other,Male,[40-50),Emergency,13,88,16,4,COPD,NO
+AfricanAmerican,Male,[80-90),Emergency,1,77,16,1,Diabetes,<30
+Hispanic,Female,[0-10),Elective,7,54,19,4,Heart Failure,NO
+AfricanAmerican,Male,[40-50),Urgent,3,69,29,2,Infection,NO
+Hispanic,Male,[50-60),Elective,6,21,7,5,Diabetes,NO
+Other,Female,[40-50),Elective,5,41,22,3,Hypertension,>30
+Caucasian,Female,[50-60),Urgent,5,22,12,8,Infection,NO
+Hispanic,Male,[50-60),Elective,11,40,24,4,Heart Failure,NO
+AfricanAmerican,Female,[60-70),Urgent,5,87,15,1,Hypertension,<30
+Other,Female,[30-40),Emergency,1,29,8,1,Cancer,NO
+Hispanic,Male,[70-80),Urgent,1,27,6,3,Kidney Disease,NO
+Caucasian,Female,[60-70),Emergency,3,69,28,9,Hypertension,NO
+Caucasian,Male,[80-90),Elective,14,72,27,7,Kidney Disease,<30
+Asian,Female,[60-70),Elective,12,15,10,2,Infection,<30
+Asian,Male,[20-30),Emergency,10,41,3,9,Kidney Disease,NO
+AfricanAmerican,Male,[20-30),Elective,4,52,19,2,Infection,NO
+Hispanic,Male,[70-80),Urgent,5,11,17,3,Infection,NO
+Hispanic,Female,[40-50),Emergency,2,69,7,2,Infection,<30
+Asian,Male,[30-40),Elective,8,32,21,3,Infection,NO
+Hispanic,Female,[70-80),Emergency,11,92,20,6,Infection,NO
+Hispanic,Male,[50-60),Urgent,11,40,26,9,Hypertension,NO
+Caucasian,Male,[10-20),Urgent,14,14,4,9,Infection,NO
+Asian,Female,[30-40),Elective,2,92,14,7,Hypertension,NO
+Other,Male,[30-40),Urgent,9,43,20,3,Infection,NO
+Asian,Male,[50-60),Emergency,2,19,22,4,Kidney Disease,NO
+Other,Female,[50-60),Urgent,13,98,15,6,Cancer,<30
+Caucasian,Male,[0-10),Emergency,9,11,24,5,Infection,NO
+AfricanAmerican,Male,[70-80),Emergency,7,20,8,2,Heart Failure,>30
+Hispanic,Male,[50-60),Urgent,8,59,21,6,Infection,NO
+Caucasian,Male,[20-30),Elective,11,40,15,3,Infection,<30
+Hispanic,Female,[80-90),Urgent,2,65,22,8,Kidney Disease,<30
+AfricanAmerican,Female,[10-20),Emergency,7,88,20,2,COPD,NO
+AfricanAmerican,Male,[70-80),Emergency,12,82,28,1,Kidney Disease,NO
+Caucasian,Female,[20-30),Urgent,6,96,14,9,Heart Failure,<30
+AfricanAmerican,Male,[40-50),Elective,4,92,27,3,COPD,NO
+Other,Female,[50-60),Elective,7,18,29,1,Diabetes,>30
+AfricanAmerican,Male,[50-60),Emergency,14,30,9,7,Diabetes,NO
+Hispanic,Male,[30-40),Emergency,13,82,8,5,Heart Failure,>30
+Hispanic,Male,[20-30),Elective,4,37,26,5,Kidney Disease,NO
+Hispanic,Male,[30-40),Urgent,2,71,28,1,Hypertension,<30
+Hispanic,Male,[0-10),Emergency,10,16,26,9,Heart Failure,<30
+Other,Male,[30-40),Emergency,12,89,17,7,Cancer,<30
+Asian,Female,[0-10),Elective,7,25,2,8,COPD,NO
+Caucasian,Male,[0-10),Urgent,8,13,25,9,COPD,<30
+Hispanic,Female,[50-60),Elective,2,13,24,6,Infection,NO
+AfricanAmerican,Male,[40-50),Urgent,5,49,3,5,Diabetes,<30
+Hispanic,Female,[30-40),Urgent,1,26,8,6,COPD,NO
+AfricanAmerican,Female,[20-30),Urgent,7,61,12,2,Heart Failure,>30
+AfricanAmerican,Female,[0-10),Emergency,8,61,1,4,COPD,NO
+Hispanic,Male,[50-60),Elective,13,45,10,3,Heart Failure,>30
+Other,Male,[10-20),Elective,6,47,20,7,Hypertension,>30
+AfricanAmerican,Female,[70-80),Urgent,5,59,3,9,Infection,>30
+AfricanAmerican,Male,[40-50),Emergency,6,72,6,5,Diabetes,NO
+Hispanic,Female,[60-70),Emergency,2,72,7,6,COPD,NO
+AfricanAmerican,Male,[10-20),Elective,1,71,20,2,Heart Failure,>30
+AfricanAmerican,Female,[70-80),Emergency,7,16,23,3,Kidney Disease,NO
+Hispanic,Female,[10-20),Emergency,7,36,25,3,Diabetes,NO
+Hispanic,Male,[30-40),Urgent,10,95,27,9,Hypertension,<30
+Caucasian,Female,[0-10),Emergency,11,23,18,7,Heart Failure,<30
+Other,Male,[40-50),Urgent,10,80,11,8,Cancer,NO
+Other,Female,[80-90),Elective,14,95,19,9,Cancer,<30
+AfricanAmerican,Female,[0-10),Emergency,2,14,5,6,Infection,>30
+Other,Male,[80-90),Elective,2,64,19,4,Infection,NO
+AfricanAmerican,Male,[70-80),Elective,1,11,11,1,Hypertension,>30
+Caucasian,Male,[50-60),Emergency,10,71,24,8,Hypertension,NO
+Hispanic,Female,[60-70),Emergency,8,30,12,7,Infection,NO
+Hispanic,Male,[20-30),Elective,8,88,10,2,COPD,NO
+Hispanic,Female,[0-10),Emergency,1,30,8,8,COPD,NO
+Other,Female,[40-50),Urgent,12,19,24,5,Heart Failure,>30
+Caucasian,Male,[10-20),Urgent,11,96,28,7,Kidney Disease,NO
+Other,Male,[40-50),Emergency,8,67,28,4,Heart Failure,NO
+Other,Female,[70-80),Elective,9,48,9,5,Kidney Disease,NO
+Caucasian,Female,[80-90),Emergency,14,14,4,8,Hypertension,NO
+Caucasian,Male,[10-20),Emergency,4,74,5,1,Diabetes,NO
+Caucasian,Male,[20-30),Elective,1,22,21,1,Heart Failure,NO
+Caucasian,Male,[20-30),Elective,1,94,8,4,Heart Failure,NO
+Hispanic,Male,[0-10),Urgent,3,99,23,3,Kidney Disease,>30
+Asian,Male,[70-80),Elective,14,94,9,2,Hypertension,NO
+Asian,Female,[50-60),Urgent,5,62,15,3,Hypertension,NO
+Caucasian,Female,[70-80),Elective,5,91,15,1,Cancer,NO
+Asian,Female,[80-90),Emergency,9,54,16,1,Kidney Disease,<30
+Asian,Female,[40-50),Urgent,10,41,14,6,Hypertension,NO
+Caucasian,Male,[20-30),Urgent,14,45,8,5,Infection,NO
+Asian,Male,[40-50),Urgent,12,90,18,8,COPD,NO
+Other,Male,[40-50),Emergency,2,69,10,2,Cancer,>30
+AfricanAmerican,Female,[40-50),Emergency,2,20,28,4,Infection,NO
+AfricanAmerican,Female,[20-30),Emergency,6,72,20,8,Diabetes,<30
+Caucasian,Male,[30-40),Emergency,9,30,6,6,Heart Failure,NO
+Hispanic,Male,[80-90),Emergency,1,61,12,1,Cancer,NO
+Caucasian,Female,[80-90),Urgent,9,64,2,4,Diabetes,<30
+Hispanic,Female,[10-20),Emergency,9,35,7,1,Heart Failure,NO
+AfricanAmerican,Male,[70-80),Urgent,13,77,16,2,COPD,>30
+Caucasian,Male,[70-80),Emergency,9,43,3,5,Hypertension,>30
+Other,Female,[60-70),Elective,5,61,13,8,Infection,>30
+Asian,Male,[70-80),Urgent,13,91,3,8,Kidney Disease,NO
+Hispanic,Male,[20-30),Elective,9,61,27,3,Infection,<30
+Asian,Male,[50-60),Urgent,11,38,18,4,COPD,NO
+Asian,Female,[0-10),Elective,4,47,11,6,Diabetes,>30
+Caucasian,Female,[60-70),Emergency,2,51,8,3,Kidney Disease,<30
+Asian,Female,[0-10),Emergency,13,30,6,2,Hypertension,>30
+Other,Female,[80-90),Emergency,6,51,1,6,COPD,NO
+Asian,Female,[0-10),Urgent,14,22,28,5,Kidney Disease,NO
+Caucasian,Female,[0-10),Elective,4,73,1,5,COPD,NO
+Other,Female,[60-70),Emergency,6,26,23,5,COPD,<30
+AfricanAmerican,Male,[10-20),Elective,3,18,8,5,Hypertension,NO
+Asian,Male,[40-50),Elective,6,50,5,3,Cancer,NO
+Caucasian,Male,[70-80),Emergency,2,10,28,7,Heart Failure,<30
+AfricanAmerican,Male,[70-80),Emergency,2,11,16,6,Kidney Disease,NO
+AfricanAmerican,Male,[20-30),Elective,13,69,11,4,Hypertension,NO
+Hispanic,Male,[60-70),Emergency,9,57,5,2,COPD,NO
+Other,Male,[20-30),Emergency,7,38,4,9,Hypertension,NO
+Asian,Female,[50-60),Emergency,3,19,6,1,Cancer,NO
+Caucasian,Female,[50-60),Urgent,13,67,14,4,Heart Failure,NO
+Hispanic,Male,[20-30),Elective,11,69,22,1,Infection,NO
+Other,Male,[60-70),Elective,1,30,19,6,Kidney Disease,NO
+Hispanic,Female,[20-30),Urgent,8,37,9,4,Heart Failure,<30
+Other,Male,[70-80),Elective,14,84,12,5,Diabetes,NO
+Other,Male,[30-40),Emergency,6,43,11,5,Kidney Disease,NO
+Asian,Female,[0-10),Elective,7,17,14,9,Heart Failure,>30
+Other,Male,[30-40),Emergency,9,68,23,1,COPD,NO
+Hispanic,Female,[60-70),Urgent,5,95,16,2,Kidney Disease,NO
+Other,Male,[30-40),Emergency,1,81,1,6,Kidney Disease,<30
+Asian,Female,[50-60),Elective,12,58,13,5,Hypertension,>30
+Asian,Female,[80-90),Elective,10,88,23,7,COPD,<30
+Hispanic,Female,[0-10),Elective,7,26,21,3,Diabetes,<30
+AfricanAmerican,Male,[40-50),Urgent,5,69,21,3,Infection,>30
+AfricanAmerican,Female,[60-70),Urgent,3,96,13,2,Cancer,NO
+Other,Male,[0-10),Elective,12,97,2,3,Heart Failure,>30
+Caucasian,Male,[30-40),Emergency,13,54,4,1,Hypertension,NO
+Other,Male,[50-60),Urgent,9,92,28,5,Heart Failure,>30
+Hispanic,Male,[10-20),Elective,1,78,6,5,Diabetes,NO
+Hispanic,Female,[40-50),Elective,1,41,26,7,Diabetes,NO
+Hispanic,Female,[0-10),Urgent,1,53,27,4,Kidney Disease,NO
+Hispanic,Male,[50-60),Urgent,3,74,23,3,Cancer,<30
+Hispanic,Male,[50-60),Urgent,12,96,27,1,Diabetes,NO
+Asian,Female,[30-40),Emergency,6,17,5,8,Heart Failure,>30
+AfricanAmerican,Male,[70-80),Emergency,10,86,25,3,COPD,>30
+Hispanic,Female,[30-40),Elective,11,81,3,2,COPD,NO
+Caucasian,Male,[70-80),Urgent,3,96,1,4,Kidney Disease,>30
+Caucasian,Male,[70-80),Emergency,8,52,4,3,Infection,<30
+Caucasian,Female,[40-50),Urgent,14,10,25,1,Heart Failure,<30
+Caucasian,Male,[30-40),Elective,14,60,20,3,Heart Failure,NO
+Asian,Female,[10-20),Emergency,10,33,2,2,Diabetes,NO
+Caucasian,Male,[20-30),Emergency,2,33,26,8,Cancer,NO
+Hispanic,Male,[20-30),Emergency,14,26,5,6,Heart Failure,NO
+Other,Male,[30-40),Elective,9,14,3,9,Hypertension,>30
+Caucasian,Female,[30-40),Urgent,3,29,29,8,Infection,NO
+Asian,Male,[40-50),Emergency,5,30,28,3,Diabetes,>30
+Asian,Male,[30-40),Elective,10,67,29,5,Hypertension,NO
+Caucasian,Male,[70-80),Urgent,8,40,9,7,Kidney Disease,NO
+Other,Male,[50-60),Elective,2,20,20,5,COPD,<30
+Caucasian,Female,[50-60),Urgent,6,61,6,8,Kidney Disease,>30
+Asian,Female,[70-80),Elective,12,24,18,5,COPD,NO
+AfricanAmerican,Male,[60-70),Urgent,5,92,6,1,Kidney Disease,NO
+Hispanic,Female,[70-80),Emergency,13,16,19,5,Heart Failure,NO
+Asian,Male,[10-20),Urgent,10,37,28,4,Hypertension,NO
+Caucasian,Male,[80-90),Elective,9,60,12,6,COPD,NO
+Hispanic,Male,[0-10),Elective,12,67,25,3,Diabetes,NO
+Caucasian,Female,[70-80),Urgent,5,14,11,5,Hypertension,NO
+Caucasian,Female,[30-40),Emergency,2,14,2,2,Diabetes,<30
+AfricanAmerican,Female,[30-40),Emergency,5,17,15,6,Hypertension,NO
+Hispanic,Female,[40-50),Urgent,12,73,12,6,Hypertension,NO
+Hispanic,Female,[70-80),Urgent,4,19,12,5,Kidney Disease,NO
+AfricanAmerican,Female,[40-50),Elective,11,47,9,6,COPD,<30
+Asian,Female,[70-80),Emergency,7,90,21,7,COPD,>30
+Caucasian,Female,[0-10),Urgent,6,17,24,5,Cancer,NO
+Other,Female,[80-90),Emergency,14,34,2,1,Hypertension,<30
+Caucasian,Male,[50-60),Urgent,2,82,22,8,Heart Failure,NO
+Caucasian,Female,[20-30),Urgent,12,75,3,4,Heart Failure,NO
+Asian,Female,[70-80),Emergency,11,88,12,9,Diabetes,NO
+Caucasian,Female,[80-90),Urgent,11,59,28,6,Diabetes,NO
+AfricanAmerican,Female,[50-60),Urgent,13,76,26,1,Kidney Disease,<30
+AfricanAmerican,Female,[60-70),Elective,5,58,16,3,Hypertension,>30
+Hispanic,Female,[0-10),Urgent,7,45,21,3,Diabetes,NO
+Other,Female,[40-50),Urgent,11,77,28,4,Diabetes,<30
+Caucasian,Female,[40-50),Urgent,7,87,24,6,Infection,NO
+Caucasian,Female,[30-40),Elective,5,50,26,7,Hypertension,NO
+Asian,Female,[50-60),Emergency,12,98,1,4,Kidney Disease,NO
+AfricanAmerican,Female,[60-70),Elective,9,71,21,6,Diabetes,NO
+Other,Male,[80-90),Elective,4,19,3,1,Kidney Disease,NO
+Hispanic,Male,[0-10),Emergency,11,30,20,8,COPD,NO
+AfricanAmerican,Female,[50-60),Elective,3,45,2,7,Kidney Disease,NO
+Hispanic,Female,[60-70),Emergency,4,21,9,9,Heart Failure,NO
+Asian,Male,[20-30),Elective,5,11,19,3,Heart Failure,<30
+Asian,Female,[70-80),Emergency,13,22,15,2,Kidney Disease,NO
+Caucasian,Male,[40-50),Urgent,6,62,18,1,Heart Failure,>30
+Other,Male,[80-90),Elective,3,41,26,3,COPD,NO
+Hispanic,Male,[40-50),Elective,2,25,11,5,Hypertension,<30
+AfricanAmerican,Male,[80-90),Elective,14,41,25,2,Heart Failure,>30
+Asian,Male,[30-40),Elective,13,41,23,3,Heart Failure,<30
+Caucasian,Female,[80-90),Urgent,4,20,16,4,Kidney Disease,NO
+Caucasian,Male,[40-50),Elective,5,19,22,7,COPD,<30
+Hispanic,Female,[80-90),Urgent,4,24,17,3,Cancer,NO
+Asian,Female,[20-30),Urgent,14,26,5,9,Cancer,NO
+Other,Male,[30-40),Urgent,11,49,12,8,Cancer,NO
+Asian,Male,[80-90),Urgent,13,27,11,4,Cancer,NO
+Hispanic,Female,[50-60),Emergency,12,64,15,1,Hypertension,NO
+Hispanic,Male,[10-20),Emergency,3,82,27,1,Kidney Disease,>30
+Asian,Male,[60-70),Elective,8,34,3,1,Kidney Disease,<30
+Hispanic,Female,[10-20),Emergency,10,68,1,1,Infection,NO
+Asian,Female,[10-20),Emergency,4,87,20,8,COPD,>30
+AfricanAmerican,Male,[0-10),Elective,14,98,29,3,Cancer,NO
+Asian,Female,[20-30),Elective,2,31,16,6,Hypertension,>30
+Asian,Male,[50-60),Elective,2,39,2,3,COPD,NO
+Hispanic,Male,[70-80),Emergency,1,93,2,5,Cancer,NO
+Hispanic,Male,[80-90),Emergency,13,94,3,7,Hypertension,<30
+Caucasian,Female,[60-70),Elective,4,53,8,2,COPD,<30
+Caucasian,Female,[30-40),Urgent,10,41,24,6,Kidney Disease,<30
+AfricanAmerican,Female,[50-60),Elective,9,60,28,6,Kidney Disease,>30
+Caucasian,Female,[40-50),Urgent,14,55,15,3,Diabetes,<30
+Asian,Female,[70-80),Urgent,11,30,7,6,Heart Failure,<30
+Hispanic,Male,[0-10),Elective,7,41,6,5,Cancer,>30
+Caucasian,Male,[0-10),Elective,12,48,9,2,Infection,<30
+Caucasian,Male,[50-60),Elective,10,21,20,9,COPD,NO
+AfricanAmerican,Male,[10-20),Emergency,7,56,28,8,Infection,>30
+AfricanAmerican,Female,[40-50),Urgent,13,27,1,3,Diabetes,NO
+Asian,Male,[0-10),Emergency,7,30,8,8,Heart Failure,<30
+Hispanic,Female,[60-70),Emergency,8,22,23,9,COPD,>30
+AfricanAmerican,Male,[0-10),Elective,1,30,23,3,Hypertension,<30
+Caucasian,Female,[30-40),Emergency,10,17,3,3,Cancer,<30
+Hispanic,Female,[80-90),Elective,13,55,4,2,Heart Failure,<30
+Hispanic,Male,[0-10),Urgent,10,16,26,8,Kidney Disease,NO
+Caucasian,Male,[30-40),Elective,8,32,25,1,Diabetes,>30
+AfricanAmerican,Male,[50-60),Emergency,4,84,15,8,Heart Failure,NO
+Caucasian,Male,[50-60),Emergency,4,95,6,7,Cancer,NO
+Hispanic,Female,[70-80),Elective,4,31,15,7,Heart Failure,NO
+Other,Male,[0-10),Elective,6,98,21,3,Cancer,NO
+Other,Male,[60-70),Emergency,7,31,3,1,Kidney Disease,NO
+Asian,Female,[0-10),Urgent,6,38,25,4,COPD,>30
+Caucasian,Male,[60-70),Urgent,1,22,21,9,Hypertension,NO
+Caucasian,Male,[20-30),Elective,12,91,21,5,Kidney Disease,NO
+Asian,Male,[70-80),Urgent,8,11,14,1,Hypertension,NO
+Asian,Male,[20-30),Emergency,13,38,20,5,COPD,NO
+Asian,Male,[0-10),Elective,10,94,14,8,Heart Failure,<30
+Hispanic,Female,[70-80),Emergency,11,88,4,8,Hypertension,NO
+Caucasian,Male,[20-30),Emergency,13,61,12,5,Diabetes,NO
+Hispanic,Male,[10-20),Urgent,7,36,17,9,Diabetes,NO
+Asian,Male,[0-10),Elective,6,59,7,1,Cancer,NO
+Caucasian,Male,[20-30),Elective,6,88,9,4,Kidney Disease,NO
+Hispanic,Male,[10-20),Urgent,5,32,3,3,COPD,NO
+Hispanic,Female,[10-20),Emergency,6,97,28,2,Cancer,<30
+Asian,Male,[50-60),Emergency,12,53,13,8,Kidney Disease,>30
+Caucasian,Female,[0-10),Emergency,9,86,15,7,Kidney Disease,NO
+Asian,Female,[10-20),Emergency,10,31,18,9,Cancer,>30
+Caucasian,Male,[50-60),Elective,9,52,19,2,Infection,NO
+Other,Male,[20-30),Elective,10,46,1,4,Kidney Disease,NO
+AfricanAmerican,Male,[30-40),Urgent,8,70,6,6,Infection,>30
+AfricanAmerican,Male,[0-10),Urgent,10,65,27,3,Diabetes,NO
+AfricanAmerican,Female,[70-80),Elective,9,12,27,8,Diabetes,>30
+Asian,Male,[60-70),Elective,13,72,23,3,Kidney Disease,NO
+Other,Male,[60-70),Emergency,10,28,27,2,Diabetes,NO
+Caucasian,Male,[20-30),Emergency,8,32,27,3,COPD,NO
+Hispanic,Male,[20-30),Urgent,8,38,2,6,Infection,<30
+Caucasian,Male,[10-20),Elective,1,39,24,2,Infection,<30
+Hispanic,Male,[0-10),Urgent,10,48,14,8,Kidney Disease,<30
+Caucasian,Female,[60-70),Elective,11,34,6,1,Diabetes,NO
+Other,Female,[60-70),Emergency,5,17,14,7,Hypertension,NO
+Hispanic,Male,[10-20),Urgent,4,67,4,2,Cancer,NO
+Asian,Male,[60-70),Urgent,2,25,21,6,Cancer,NO
+Caucasian,Male,[70-80),Elective,8,81,8,2,Infection,>30
+Caucasian,Female,[0-10),Emergency,3,10,3,2,Kidney Disease,NO
+Hispanic,Male,[80-90),Urgent,4,14,19,8,Kidney Disease,>30
+Asian,Female,[60-70),Emergency,12,12,14,2,COPD,>30
+Asian,Male,[20-30),Urgent,7,74,27,7,Heart Failure,NO
+Other,Male,[70-80),Emergency,10,13,20,3,Heart Failure,<30
+Asian,Male,[60-70),Elective,9,73,17,8,Infection,NO
+Asian,Male,[70-80),Urgent,2,98,25,7,Cancer,NO
+Asian,Female,[50-60),Urgent,3,19,8,8,COPD,NO
+AfricanAmerican,Female,[80-90),Emergency,4,30,24,7,COPD,NO
+Other,Male,[40-50),Emergency,10,55,14,6,COPD,NO
+Caucasian,Male,[20-30),Urgent,1,36,26,7,Infection,NO
+Hispanic,Female,[20-30),Elective,7,75,6,5,Heart Failure,NO
+Caucasian,Female,[0-10),Emergency,2,50,23,7,Cancer,NO
+Other,Female,[70-80),Emergency,5,22,22,1,COPD,<30
+Hispanic,Female,[10-20),Emergency,1,18,16,1,Cancer,<30
+Other,Male,[20-30),Urgent,3,45,25,9,Diabetes,NO
+Asian,Female,[70-80),Urgent,12,95,19,5,Kidney Disease,NO
+Hispanic,Male,[70-80),Urgent,2,99,14,5,Kidney Disease,<30
+Asian,Female,[30-40),Urgent,1,67,19,3,Cancer,NO
+Caucasian,Female,[30-40),Elective,7,63,3,5,Hypertension,<30
+Caucasian,Female,[40-50),Elective,5,21,10,3,Hypertension,NO
+Hispanic,Female,[50-60),Urgent,1,90,19,9,Infection,NO
+Hispanic,Female,[40-50),Elective,6,87,9,9,Infection,NO
+Other,Male,[60-70),Emergency,5,23,28,6,Kidney Disease,NO
+Other,Male,[10-20),Emergency,3,43,20,1,Diabetes,<30
+Asian,Female,[60-70),Emergency,12,62,13,7,Heart Failure,NO
+Hispanic,Female,[60-70),Urgent,7,29,7,7,Heart Failure,<30
+Caucasian,Male,[0-10),Emergency,11,84,14,4,Infection,>30
+Other,Female,[60-70),Elective,10,25,9,8,Diabetes,NO
+Other,Female,[40-50),Urgent,9,79,27,6,Infection,<30
+Caucasian,Male,[20-30),Elective,14,65,28,4,Heart Failure,NO
+Other,Female,[20-30),Emergency,13,92,23,4,Cancer,NO
+Asian,Female,[30-40),Emergency,13,67,25,2,Infection,<30
+Hispanic,Male,[10-20),Emergency,9,13,28,2,COPD,NO
+Caucasian,Male,[10-20),Urgent,14,13,19,4,Cancer,NO
+Hispanic,Male,[0-10),Elective,9,29,15,5,Infection,NO
+Other,Female,[40-50),Urgent,2,19,20,8,Kidney Disease,NO
+Other,Male,[30-40),Urgent,3,33,14,6,Infection,>30
+Caucasian,Male,[10-20),Emergency,7,35,24,4,Kidney Disease,>30
+Asian,Male,[20-30),Urgent,5,46,6,7,Diabetes,<30
+AfricanAmerican,Male,[60-70),Urgent,2,94,21,8,Heart Failure,<30
+Caucasian,Male,[60-70),Emergency,3,63,29,2,Cancer,NO
+AfricanAmerican,Male,[30-40),Urgent,10,30,4,7,Cancer,NO
+AfricanAmerican,Female,[40-50),Emergency,6,83,8,2,Hypertension,NO
+Asian,Female,[40-50),Emergency,13,47,17,2,Hypertension,NO
+AfricanAmerican,Male,[50-60),Emergency,7,55,9,8,Heart Failure,NO
+AfricanAmerican,Male,[80-90),Emergency,9,13,1,2,Hypertension,>30
+Asian,Male,[10-20),Urgent,1,69,24,9,Cancer,NO
+AfricanAmerican,Female,[40-50),Emergency,11,66,20,1,Infection,NO
+AfricanAmerican,Female,[20-30),Emergency,7,54,25,9,Diabetes,NO
+AfricanAmerican,Female,[30-40),Urgent,8,29,14,1,Diabetes,<30
+Caucasian,Female,[50-60),Urgent,12,26,11,2,Heart Failure,<30
+Caucasian,Female,[70-80),Elective,14,80,21,6,Hypertension,NO
+Caucasian,Female,[0-10),Urgent,3,13,3,6,Infection,NO
+Asian,Female,[70-80),Urgent,4,23,9,1,Diabetes,>30
+Other,Female,[60-70),Elective,10,12,27,7,Diabetes,NO
+AfricanAmerican,Female,[0-10),Urgent,6,97,14,8,COPD,NO
+AfricanAmerican,Male,[10-20),Urgent,10,89,9,2,COPD,<30
+Asian,Male,[20-30),Urgent,7,67,4,8,Cancer,>30
+AfricanAmerican,Male,[0-10),Urgent,13,64,27,9,Diabetes,NO
+Caucasian,Male,[80-90),Elective,14,13,4,6,Heart Failure,<30
+Other,Female,[70-80),Urgent,4,33,28,5,Kidney Disease,>30
+Hispanic,Female,[10-20),Urgent,8,43,8,9,Kidney Disease,NO
+AfricanAmerican,Male,[80-90),Elective,5,39,2,9,Infection,>30
+Caucasian,Female,[60-70),Emergency,1,91,9,1,Diabetes,<30
+Hispanic,Male,[80-90),Elective,4,28,29,3,Diabetes,<30
+Other,Female,[50-60),Emergency,3,40,14,9,Cancer,<30
+Hispanic,Male,[50-60),Elective,9,69,22,2,Diabetes,NO
+Caucasian,Female,[30-40),Elective,8,69,9,4,Heart Failure,NO
+Hispanic,Female,[10-20),Urgent,1,28,24,4,COPD,NO
+Asian,Male,[60-70),Emergency,11,58,23,2,Diabetes,NO
+Hispanic,Female,[40-50),Urgent,6,72,16,3,Diabetes,NO
+AfricanAmerican,Male,[50-60),Emergency,9,92,29,3,Cancer,>30
+AfricanAmerican,Male,[10-20),Elective,7,31,17,1,Hypertension,>30
+Asian,Male,[40-50),Elective,4,33,16,6,Cancer,<30
+Caucasian,Male,[30-40),Emergency,13,85,12,8,Cancer,>30
+AfricanAmerican,Female,[80-90),Urgent,1,39,3,3,Heart Failure,<30
+Other,Female,[50-60),Urgent,12,67,11,5,Infection,NO
+AfricanAmerican,Female,[10-20),Urgent,2,40,14,1,Diabetes,NO
+AfricanAmerican,Male,[0-10),Urgent,12,73,18,7,Cancer,NO
+Caucasian,Female,[40-50),Elective,5,28,21,1,Cancer,<30
+Hispanic,Male,[80-90),Elective,12,57,21,9,Hypertension,NO
+AfricanAmerican,Female,[50-60),Elective,11,54,5,8,Cancer,<30
+Asian,Female,[60-70),Elective,5,64,16,7,Kidney Disease,NO
+Hispanic,Female,[40-50),Elective,8,64,20,7,Infection,<30
+Other,Male,[50-60),Urgent,6,27,5,5,Diabetes,>30
+Caucasian,Female,[40-50),Urgent,8,72,3,5,Diabetes,<30
+Other,Female,[80-90),Urgent,2,56,12,5,Hypertension,>30
+Hispanic,Male,[50-60),Urgent,3,84,1,1,Heart Failure,>30
+Hispanic,Female,[70-80),Elective,6,66,21,8,Diabetes,>30
+Hispanic,Male,[10-20),Elective,12,54,29,1,Kidney Disease,>30
+Other,Female,[80-90),Elective,13,42,9,4,Diabetes,>30
+Hispanic,Male,[40-50),Emergency,10,26,29,9,Kidney Disease,<30
+Other,Male,[60-70),Urgent,3,79,9,9,Infection,NO
+Hispanic,Female,[0-10),Urgent,6,13,4,5,Infection,NO
+Asian,Male,[40-50),Elective,6,29,3,4,COPD,NO
+Hispanic,Male,[10-20),Urgent,2,56,17,3,COPD,NO
+Other,Male,[50-60),Urgent,7,24,2,3,Kidney Disease,NO
+AfricanAmerican,Male,[0-10),Elective,12,79,24,5,Heart Failure,>30
+Hispanic,Male,[20-30),Emergency,2,56,1,1,Diabetes,>30
+AfricanAmerican,Male,[40-50),Emergency,6,87,8,5,Cancer,>30
+Asian,Female,[30-40),Emergency,1,84,13,6,Diabetes,NO
+Caucasian,Male,[20-30),Elective,3,18,23,7,COPD,NO
+Asian,Male,[40-50),Urgent,2,99,15,9,Cancer,NO
+Hispanic,Female,[70-80),Elective,7,25,8,3,Kidney Disease,NO
+AfricanAmerican,Female,[30-40),Elective,14,78,12,2,Cancer,NO
+AfricanAmerican,Female,[0-10),Urgent,4,70,22,3,Diabetes,NO
+Other,Female,[60-70),Emergency,8,19,12,9,Diabetes,>30
+AfricanAmerican,Female,[70-80),Emergency,6,59,14,7,Heart Failure,<30
+Other,Female,[20-30),Elective,12,12,15,9,Hypertension,NO
+Caucasian,Female,[50-60),Emergency,10,86,15,2,Cancer,NO
+Hispanic,Male,[10-20),Elective,4,79,9,5,COPD,NO
+Other,Male,[60-70),Elective,5,90,19,4,COPD,NO
+Caucasian,Female,[70-80),Urgent,13,60,26,2,Hypertension,>30
+AfricanAmerican,Male,[50-60),Urgent,13,28,20,9,Diabetes,NO
+AfricanAmerican,Male,[50-60),Urgent,9,51,29,9,Heart Failure,NO
+Caucasian,Male,[40-50),Elective,7,44,22,6,Heart Failure,NO
+AfricanAmerican,Female,[70-80),Urgent,10,55,8,6,COPD,NO
+Caucasian,Female,[0-10),Emergency,14,35,21,8,Heart Failure,<30
+Other,Male,[30-40),Emergency,14,78,19,6,Infection,<30
+Other,Female,[30-40),Elective,9,73,6,1,Hypertension,<30
+Caucasian,Male,[20-30),Elective,7,46,20,4,Diabetes,NO
+Other,Male,[20-30),Urgent,12,93,25,7,Infection,NO
+Other,Male,[30-40),Elective,1,58,29,2,Hypertension,NO
+Other,Male,[0-10),Elective,12,30,19,9,Kidney Disease,>30
+Asian,Female,[10-20),Emergency,8,83,4,8,Cancer,NO
+Hispanic,Female,[80-90),Emergency,4,73,23,8,COPD,NO
+AfricanAmerican,Female,[10-20),Urgent,3,14,7,7,Heart Failure,<30
+Asian,Male,[40-50),Elective,14,79,28,4,Kidney Disease,<30
+Other,Female,[80-90),Elective,13,99,28,2,Heart Failure,NO
+Caucasian,Male,[80-90),Emergency,7,13,4,3,Infection,NO
+Other,Female,[70-80),Elective,12,48,22,6,Diabetes,NO
+Hispanic,Male,[0-10),Emergency,3,44,12,5,Diabetes,>30
+Other,Male,[0-10),Urgent,8,10,13,8,Diabetes,NO
+Caucasian,Male,[80-90),Emergency,6,33,3,6,Heart Failure,>30
+Hispanic,Female,[70-80),Elective,5,66,22,6,Kidney Disease,NO
+Other,Female,[80-90),Urgent,4,79,12,1,Diabetes,>30
+Hispanic,Female,[60-70),Emergency,8,50,2,4,Kidney Disease,>30
+AfricanAmerican,Female,[20-30),Emergency,8,63,24,5,Heart Failure,NO
+AfricanAmerican,Male,[20-30),Urgent,12,55,2,3,Infection,>30
+Other,Female,[10-20),Urgent,1,69,27,9,Kidney Disease,NO
+Hispanic,Female,[40-50),Emergency,9,69,23,1,Infection,>30
+Caucasian,Male,[20-30),Elective,14,66,9,6,Heart Failure,<30
+Other,Male,[50-60),Emergency,5,40,1,6,Heart Failure,NO
+AfricanAmerican,Male,[10-20),Urgent,4,93,8,5,COPD,<30
+AfricanAmerican,Female,[20-30),Emergency,6,33,23,5,Heart Failure,>30
+Other,Male,[40-50),Urgent,6,98,6,5,Heart Failure,NO
+Hispanic,Male,[0-10),Urgent,2,45,6,6,Hypertension,NO
+AfricanAmerican,Male,[0-10),Elective,8,94,22,8,Diabetes,<30
+Hispanic,Female,[80-90),Urgent,7,39,25,2,COPD,>30
+AfricanAmerican,Male,[60-70),Urgent,1,33,18,6,Cancer,NO
+AfricanAmerican,Female,[0-10),Elective,5,39,17,1,COPD,NO
+Asian,Female,[70-80),Urgent,12,95,29,4,COPD,NO
+AfricanAmerican,Male,[20-30),Elective,6,16,12,3,Cancer,NO
+Caucasian,Male,[70-80),Elective,4,44,6,9,Hypertension,NO
+Other,Female,[40-50),Urgent,2,64,26,3,Infection,>30
+Other,Male,[0-10),Urgent,13,23,27,6,Heart Failure,NO
+Hispanic,Male,[60-70),Emergency,14,19,8,1,Diabetes,<30
+AfricanAmerican,Female,[40-50),Elective,4,89,19,6,Kidney Disease,NO
+Caucasian,Female,[50-60),Emergency,1,25,28,4,Cancer,NO
+Hispanic,Male,[50-60),Urgent,7,63,10,8,Infection,NO
+Asian,Female,[70-80),Emergency,2,98,1,9,Cancer,NO
+Hispanic,Male,[80-90),Elective,13,86,25,4,Heart Failure,<30
+Hispanic,Male,[10-20),Emergency,2,79,29,6,Hypertension,>30
+AfricanAmerican,Male,[80-90),Elective,9,53,13,1,Cancer,<30
+Asian,Female,[80-90),Urgent,5,82,17,4,Heart Failure,>30
+Hispanic,Male,[60-70),Urgent,2,54,3,7,Heart Failure,>30
+Caucasian,Male,[0-10),Elective,11,65,8,1,Hypertension,NO
+Caucasian,Male,[60-70),Urgent,9,93,14,8,COPD,>30
+Other,Female,[40-50),Urgent,9,91,3,6,COPD,<30
+Asian,Female,[50-60),Urgent,1,66,16,5,Diabetes,NO
+Asian,Female,[60-70),Urgent,11,30,13,9,Diabetes,<30
+Other,Female,[40-50),Elective,3,77,20,2,COPD,NO
+Hispanic,Female,[60-70),Emergency,4,59,24,5,Infection,NO
+Asian,Male,[80-90),Emergency,14,42,17,6,Kidney Disease,<30
+Caucasian,Female,[20-30),Urgent,7,16,13,7,Heart Failure,NO
+Caucasian,Female,[70-80),Emergency,10,79,29,5,Kidney Disease,NO
+AfricanAmerican,Female,[10-20),Emergency,4,24,6,9,Heart Failure,>30
+Asian,Male,[60-70),Urgent,2,91,17,1,COPD,<30
+Hispanic,Female,[10-20),Urgent,7,41,14,7,Diabetes,NO
+Other,Female,[30-40),Emergency,6,84,17,7,Infection,<30
+Other,Male,[60-70),Elective,3,29,8,4,Diabetes,NO
+Hispanic,Female,[20-30),Urgent,6,97,11,9,Kidney Disease,NO
+AfricanAmerican,Male,[10-20),Elective,11,24,20,5,Diabetes,>30
+Other,Male,[60-70),Emergency,6,57,28,4,COPD,<30
+Asian,Male,[0-10),Urgent,12,80,1,7,Infection,NO
+AfricanAmerican,Male,[70-80),Elective,5,30,26,4,Kidney Disease,>30
+Asian,Male,[20-30),Urgent,4,51,7,3,Infection,>30
+Caucasian,Female,[10-20),Emergency,10,35,21,9,Heart Failure,NO
+AfricanAmerican,Male,[20-30),Elective,12,23,21,8,Diabetes,NO
+Other,Male,[40-50),Emergency,1,66,17,1,Infection,NO
+AfricanAmerican,Female,[70-80),Emergency,10,46,10,7,Hypertension,<30
+AfricanAmerican,Male,[60-70),Urgent,6,67,11,9,Diabetes,<30
+AfricanAmerican,Female,[60-70),Elective,2,30,22,8,Heart Failure,<30
+AfricanAmerican,Female,[60-70),Emergency,13,91,9,8,Infection,>30
+Asian,Female,[70-80),Emergency,3,78,9,6,Kidney Disease,<30
+Caucasian,Male,[0-10),Elective,14,12,24,4,Heart Failure,NO
+Hispanic,Male,[30-40),Emergency,8,96,5,8,Hypertension,NO
+AfricanAmerican,Male,[50-60),Emergency,10,99,17,3,Infection,NO
+Other,Female,[80-90),Elective,14,46,9,9,Cancer,NO
+AfricanAmerican,Male,[10-20),Elective,14,97,17,2,Cancer,<30
+Other,Male,[0-10),Elective,6,58,24,2,COPD,>30
+Asian,Male,[10-20),Elective,3,28,21,7,Diabetes,NO
+Other,Female,[60-70),Urgent,7,98,19,4,Kidney Disease,NO
+Hispanic,Female,[20-30),Elective,4,94,27,8,COPD,<30
+Caucasian,Male,[10-20),Urgent,14,21,7,9,Infection,NO
+Other,Male,[60-70),Urgent,9,70,23,7,Cancer,NO
+Other,Male,[10-20),Urgent,5,50,9,5,Cancer,NO
+Caucasian,Male,[20-30),Emergency,3,42,7,8,Cancer,NO
+Hispanic,Female,[60-70),Urgent,2,59,13,4,Infection,>30
+AfricanAmerican,Female,[30-40),Urgent,11,77,11,2,Cancer,NO
+Other,Female,[0-10),Emergency,2,80,14,6,Heart Failure,NO
+Caucasian,Female,[40-50),Emergency,3,95,19,9,Infection,NO
+Asian,Male,[80-90),Emergency,2,42,11,1,Kidney Disease,>30
+Caucasian,Male,[70-80),Elective,14,90,13,7,COPD,NO
+Asian,Male,[80-90),Emergency,4,33,14,9,Kidney Disease,NO
+Hispanic,Female,[80-90),Emergency,2,70,13,9,Hypertension,NO
+AfricanAmerican,Male,[60-70),Urgent,10,70,1,3,Cancer,NO
+Caucasian,Female,[30-40),Emergency,9,37,8,5,Hypertension,NO
+Other,Female,[40-50),Elective,2,67,12,8,Diabetes,<30
+Hispanic,Male,[0-10),Emergency,9,52,19,8,Diabetes,NO
+Caucasian,Male,[0-10),Elective,13,50,12,4,Hypertension,NO
+Other,Male,[20-30),Emergency,6,48,8,1,Infection,>30
+Caucasian,Female,[70-80),Emergency,1,95,8,1,Kidney Disease,NO
+Asian,Male,[10-20),Emergency,4,58,29,4,Hypertension,NO
+Caucasian,Female,[30-40),Emergency,14,26,21,6,Diabetes,NO
+Caucasian,Male,[10-20),Elective,1,79,13,8,Hypertension,>30
+Caucasian,Female,[40-50),Elective,14,79,12,6,Infection,NO
